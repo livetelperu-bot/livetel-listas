@@ -1,5 +1,8 @@
 #EXTM3U
+
 # PELÍCULAS Y SERIES | Origen: 2 listas combinadas | Total: 81818
+#EXTINF:-1 tvg-id="" tvg-name="Avengers: Doomsday (2026)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaGjlqyExdOSRNNXJRkz0evfpiCSvunJ6HgZJDW-WTvg&s=10" group-title="⭐️ Estrenos 2026 ⭐️",Avengers: Doomsday (2026)
+https://cdn.vids.st/video219407/QXZlbmdlcnMgRG9vbXNkYXkuMjAyNg.VOSE.mp4
 #EXTINF:-1 tvg-id="" tvg-name="3 ½ Minutes, 10 Bullets (2015)" tvg-logo="http://redworld.pro:8880/images/2d414ff6c094e05cea0c4aad88e4ced5.jpg" group-title="⭐️Acción",3 ½ Minutes,10 Bullets (2015)
 http://superxlatino.com:8880/movie/ch4k3p/ZtDsfDB2FvTm/545876.mkv
 #EXTINF:-1 tvg-id="" tvg-name="6 Balas (2012)" tvg-logo="http://redworld.pro:8880/images/3f496282c8807436e5056f00f35d97c0.jpg" group-title="⭐️Acción",6 Balas (2012)
